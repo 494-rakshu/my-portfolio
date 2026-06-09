@@ -15,6 +15,11 @@ const SKILLS = [
   { name: "Blockchain", icon: "⛓️", cat: "Emerging Tech" },
   { name: "Arduino / IoT", icon: "🔌", cat: "Hardware" },
   { name: "Git & GitHub", icon: "🔧", cat: "DevOps" },
+  { name: "Routing & Networking", icon: "🌐", cat: "Networking" },
+  { name: "Network Security", icon: "🛡️", cat: "Security" },
+  { name: "IAM", icon: "🔐", cat: "Security" },
+  { name: "CIA Triad", icon: "🔒", cat: "Security" },
+  { name: "Cyber Threats", icon: "⚠️", cat: "Security" },
 ];
 
 const PROJECTS = [
@@ -349,7 +354,7 @@ export default function Portfolio() {
   const [typedText, setTypedText] = useState("");
   const [contactForm, setContactForm] = useState({ name: "", email: "", message: "" });
   const [sent, setSent] = useState(false);
-  const headline = "Data Analytics Enthusiast | Aspiring Data Analyst | CSE Student";
+  const headline = "Aspiring Cloud Architect | Cloud Computing & Cybersecurity Enthusiast | CSE Student";
 
   useEffect(() => {
     const iv = setInterval(() => {
@@ -459,7 +464,7 @@ export default function Portfolio() {
             {typedText}<span className="blink" style={{ color: "#A855F7" }}>|</span>
           </div>
           <p style={{ color: "#9CA3C4", fontSize: 16, maxWidth: 560, margin: "0 auto 38px", lineHeight: 1.75 }}>
-            Turning data into <span style={{ color: "#A855F7" }}>actionable insights</span> and transforming ideas into <span style={{ color: "#A855F7" }}>impactful solutions</span>.
+            Building <span style={{ color: "#A855F7" }}>secure cloud systems</span> and defending digital infrastructure with a <span style={{ color: "#A855F7" }}>security-first mindset</span>.
           </p>
           <div style={{ display: "flex", gap: 14, justifyContent: "center", flexWrap: "wrap" }}>
             <button className="btn-outline pulse-anim" onClick={() => scrollTo("Projects")}>View Projects →</button>
@@ -477,16 +482,16 @@ export default function Portfolio() {
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 48 }}>
               <div>
                 <p style={{ color: "#9CA3C4", fontSize: 15, lineHeight: 1.85, marginBottom: 16 }}>
-                  I'm <span style={{ color: "#A855F7" }}>Rakshitha Reddy</span>, a Computer Science & Engineering student passionate about <span style={{ color: "#F0EBFF" }}>Data Analytics, Data Science, Artificial Intelligence, Business Intelligence</span>, and <span style={{ color: "#F0EBFF" }}>Software Development</span>.
+                  I'm <span style={{ color: "#A855F7" }}>Rakshitha Reddy</span>, a Computer Science & Engineering student passionate about <span style={{ color: "#F0EBFF" }}>Cloud Computing</span> and <span style={{ color: "#F0EBFF" }}>Cybersecurity</span>.
                 </p>
                 <p style={{ color: "#9CA3C4", fontSize: 15, lineHeight: 1.85, marginBottom: 16 }}>
-                  I enjoy solving real-world problems through data-driven decision-making. From building AI-powered blockchain analysis agents to developing Power BI dashboards and IoT safety systems, I bring both analytical and engineering skills to every challenge.
+                  I'm driven by the challenge of building secure, scalable systems in the cloud. From exploring cloud infrastructure and security operations to working on AI-powered and blockchain projects, I bring both technical depth and a security-first mindset to everything I build.
                 </p>
                 <p style={{ color: "#9CA3C4", fontSize: 15, lineHeight: 1.85, marginBottom: 24 }}>
                   I continuously grow through projects, certifications, hackathons, and programs like the <span style={{ color: "#A855F7" }}>McKinsey Forward Program</span> and <span style={{ color: "#A855F7" }}>Agentathon 2025</span>.
                 </p>
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
-                  {["Data Analytics","AI & Agentic Systems","Blockchain","Power BI","IoT","Business Intelligence"].map(t => (
+                  {["Cloud Computing","Cybersecurity","AI & Agentic Systems","Blockchain","Security Operations","IoT"].map(t => (
                     <span key={t} style={{ padding: "3px 10px", borderRadius: 20, fontSize: 11, fontFamily: "'Space Mono',monospace", background: "rgba(168,85,247,0.07)", color: "#A855F7", border: "1px solid rgba(168,85,247,0.18)" }}>{t}</span>
                   ))}
                 </div>
